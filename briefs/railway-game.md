@@ -27,5 +27,18 @@ What matters most to this team, beyond your persona's goal:
 4. Text left in another language than yours, or translations that read oddly.
 5. Panels that cover the map so the player cannot see what they just did.
 
+Recent UI additions to inspect whenever you reach them (do not force all of
+them if they conflict with your persona's natural flow):
+- **New-game menu**: old demo maps were retired in favour of a direct Taiwan
+  High Speed Rail experience and real-world city starts, plus optional career
+  goal selection. Check clarity, hierarchy, and large-text layout.
+- **Station panel**: 24-hour ridership bar and station concourse live departure
+  board (TV / PIDS mode). Check legibility, truncation, and dark-mode contrast.
+- **Track building & map overlays**: ground/viaduct/tunnel cost comparison card,
+  compass edge place-name labels, current place name, camera spot bookmarks,
+  and tapping a 3D building to inspect its card / demolition preview.
+- **Settings & HUD**: local currency display toggle (NT$, HK$, ¥, €) and
+  consistent Traditional Chinese (`zh-TW`) / Japanese (`ja-JP`) wording.
+
 Write `report.md` and `findings.json` in English, but quote the app's own
 text exactly as shown.
